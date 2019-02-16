@@ -17,4 +17,4 @@ REPRESENTATION OF BLACK BOX MODEL
 
 
 LIST OF THE FUNCTIONS
-1. 
+1. ![screenshot 1](https://user-images.githubusercontent.com/47132090/52896464-7a93e100-31ee-11e9-9eaf-237d8152ea5d.png)
