@@ -24,9 +24,6 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 # MORPHOLOGICAL CHART
 
-![](![img_20190217_135207](https://user-images.githubusercontent.com/47132090/52910510-8c44b980-32be-11e9-8327-256b8efe89fd.jpg))
-
-![img_20190217_134953](https://user-images.githubusercontent.com/47132090/52910633-66201900-32c0-11e9-896a-900f7aa71d24.jpg)
-
+![img_20190217_135207](https://user-images.githubusercontent.com/47132090/52910793-9cf72e80-32c2-11e9-92c9-1328d2159078.jpg)
 
 
