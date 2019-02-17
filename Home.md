@@ -16,15 +16,17 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 ![img_20190217_132249](https://user-images.githubusercontent.com/47132090/52910460-a8942680-32bd-11e9-9e37-1daed9107b5b.jpg)
 
-LIST OF THE FUNCTIONS
+# LIST OF THE FUNCTIONS
 
 ![img_20190217_132504](https://user-images.githubusercontent.com/47132090/52910486-06287300-32be-11e9-9b75-71e2986a50bc.jpg)
 
-GLASS BOX REPRESENTATION OF THE SYSTEM
+# GLASS BOX REPRESENTATION OF THE SYSTEM
 
-MORPHOLOGICAL CHART
+# MORPHOLOGICAL CHART
 
 ![](![img_20190217_135207](https://user-images.githubusercontent.com/47132090/52910510-8c44b980-32be-11e9-8327-256b8efe89fd.jpg))
+
+![img_20190217_134953](https://user-images.githubusercontent.com/47132090/52910633-66201900-32c0-11e9-896a-900f7aa71d24.jpg)
 
 
 
