@@ -18,6 +18,7 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 LIST OF THE FUNCTIONS
 
+![img_20190217_132504](https://user-images.githubusercontent.com/47132090/52910486-06287300-32be-11e9-9b75-71e2986a50bc.jpg)
 
 
 
