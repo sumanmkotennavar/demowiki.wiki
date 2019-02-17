@@ -24,8 +24,7 @@ GLASS BOX REPRESENTATION OF THE SYSTEM
 
 MORPHOLOGICAL CHART
 
-![img_20190217_135207](https://user-images.githubusercontent.com/47132090/52910510-8c44b980-32be-11e9-8327-256b8efe89fd.jpg)
-
+![](![img_20190217_135207](https://user-images.githubusercontent.com/47132090/52910510-8c44b980-32be-11e9-8327-256b8efe89fd.jpg))
 
 
 
