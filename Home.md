@@ -14,6 +14,11 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 # REPRESENTATION OF BLACK BOX MODEL
 
+![img_20190217_132249](https://user-images.githubusercontent.com/47132090/52910460-a8942680-32bd-11e9-9e37-1daed9107b5b.jpg)
+
+LIST OF THE FUNCTIONS
+
+
 
 
 
